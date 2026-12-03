@@ -76,7 +76,7 @@ Paste the GitHub URL into Claude Code, and ask it to install the skill.
 | Skill | Description |
 |-------|-------------|
 | [find-airbnb](https://github.com/HartreeWorks/skill--find-airbnb) | Search Airbnb and rank listings against a taste profile built from your past stays, with a short rationale for each score. |
-| [find-flights](https://github.com/HartreeWorks/skill--find-flights) | Search flexible-date flights across Google Flights and Skyscanner and rank them by price, routing, baggage, seats, and time trade-offs. |
+| [find-flights](https://github.com/HartreeWorks/skill--find-flights) | Search flexible-date flights across Google Flights and Skyscanner, rank them against your rules, and present them as a report with door-to-door times and a Book button that takes the booking up to payment. |
 | [find-hotel](https://github.com/HartreeWorks/skill--find-hotel) | Find the hotel you would have picked yourself: start from your favourites, sweep Booking.com, grade room design and desk from photos, and drive a reservation up to the payment step. |
 | [find-route](https://github.com/HartreeWorks/skill--find-route) | Get walking, cycling and public-transport times between two places from routing services instead of estimates. |
 | [find-trains](https://github.com/HartreeWorks/skill--find-trains) | Search European rail options on Trainline, escalate to Deutsche Bahn for complex routings, and prepare a Trainline booking. |
