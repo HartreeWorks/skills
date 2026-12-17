@@ -30,6 +30,7 @@ Paste the GitHub URL into Claude Code, and ask it to install the skill.
 | [proofread-gdoc](https://github.com/HartreeWorks/skill--proofread-gdoc) | Proof of concept: proofread a Google Doc and write the edits back as real tracked suggestions, each with an anchored comment explaining it. |
 | [tab](https://github.com/HartreeWorks/skill--tab) | Branch the current conversation into a fresh Claude/Codex session in a new Warp tab (same window), seeded with a handoff prompt; supports forking the current session. Requires the pane skill. |
 | [project-management](https://github.com/HartreeWorks/skill--project-management) | Manage projects with scaffolding, Google Docs integration, and memory. |
+| [prototype](https://github.com/HartreeWorks/skill--prototype) | Build throwaway wireframes, logic demos and UI variants to answer a design question. |
 | [retro](https://github.com/HartreeWorks/skill--retro) | Log complete Claude Code or Codex conversations for later retrospective analysis. |
 | [rich-doc](https://github.com/HartreeWorks/skill--rich-doc) | Write briefings, primers and plans that lead with what the reader must decide or know, with diagrams, tables and screenshots. |
 | [roughdraft](https://github.com/HartreeWorks/skill--roughdraft) | Open Markdown files in Roughdraft for review, process the resulting comments and suggested edits, and write CriticMarkup feedback. |
