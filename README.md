@@ -22,6 +22,7 @@ Paste the GitHub URL into Claude Code, and ask it to install the skill.
 | [chief-of-staff](https://github.com/HartreeWorks/skill--chief-of-staff) | Daily briefings integrating calendar, week-plan priorities, email/WhatsApp triage, and agent activity, plus schedule refreshes and accountability recaps. |
 | [commit-review](https://github.com/HartreeWorks/skill--commit-review) | Analyse uncommitted changes, group into logical changesets, and interactively commit each group. |
 | [day-tracker](https://github.com/HartreeWorks/skill--day-tracker) | Screenshot-based time tracking with AI captions, a local timeline, and daily recaps. |
+| [ensemble](https://github.com/HartreeWorks/skill--ensemble) | Get parallel critiques or designs from Codex, Claude, Grok and Gemini, run on your existing subscriptions |
 | [fact-check](https://github.com/HartreeWorks/skill--fact-check) | Fact-checks a draft document, web page or Google Doc against its sources, producing a review page with every claim highlighted and its verbatim evidence on hover, a findings file, and optional suggested edits in the Google Doc. |
 | [ofac-screen](https://github.com/HartreeWorks/skill--ofac-screen) | Screen payees against OFAC sanctions lists and save matching evidence for review. |
 | [own-it](https://github.com/HartreeWorks/skill--own-it) | Plan, coach, and review high-autonomy AI projects with problem-framing gates, clear authority boundaries, drift checks, and post-project retros. |
@@ -36,6 +37,7 @@ Paste the GitHub URL into Claude Code, and ask it to install the skill.
 | [roughdraft](https://github.com/HartreeWorks/skill--roughdraft) | Open Markdown files in Roughdraft for review, process the resulting comments and suggested edits, and write CriticMarkup feedback. |
 | [schedule-task](https://github.com/HartreeWorks/skill--schedule-task) | Manage macOS launchd LaunchAgents for scheduled command execution. |
 | [send-email](https://github.com/HartreeWorks/skill--send-email) | Send emails via Gmail SMTP with preview and confirmation. Simple App Password auth - no API keys needed. |
+| [second-opinion](https://github.com/HartreeWorks/skill--second-opinion) | Ask another AI model to critique the conversation you are having with your coding agent |
 | [slack](https://github.com/HartreeWorks/skill--slack) | Read Slack links as whole threads, and search, digest, export and send messages across multiple workspaces. |
 | [summarise-call](https://github.com/HartreeWorks/skill--summarise-call) | Summarise calls recorded in Granola or Fireflies into a structured summary and tidied transcript. |
 | [toggl-report](https://github.com/HartreeWorks/skill--toggl-report) | Download Toggl PDF reports, fetch time entries as JSON, create entries, and list projects/workspaces. |
